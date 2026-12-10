@@ -1,0 +1,9 @@
+.venv/
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*.bak
+*backup.csv
+.ipynb_checkpoints/

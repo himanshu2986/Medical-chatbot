@@ -1,0 +1,41 @@
+Disease,Precaution_1,Precaution_2,Precaution_3,Precaution_4
+Drug Reaction,Discontinue suspected trigger immediately,Seek urgent emergency medical care,Document medication name and dosage,Avoid self-medicating
+Malaria,Consult hospital for blood smear test,Maintain oral hydration with electrolyte fluids,Use mosquito nets and repellents,Monitor body temperature regularly
+Allergy,Apply cold compress to relieve itching,Identify and avoid trigger allergens,Keep a detailed symptom and food diary,Consult an allergist if symptoms recur
+Hypothyroidism,Consult an endocrinologist for thyroid panel,Maintain balanced nutrient-rich diet,Adhere strictly to prescribed therapy,Schedule routine follow-up lab tests
+Psoriasis,Keep skin moisturized with gentle emollients,Avoid harsh soaps and skin trauma,Consult a dermatologist for targeted care,Manage stress and lifestyle triggers
+GERD,Avoid spicy acidic and fatty foods,Remain upright for 2-3 hours after meals,Elevate head of bed during sleep,Maintain healthy body weight
+Chronic cholestasis,Consult a gastroenterologist or hepatologist,Follow prescribed antipruritic protocol,Consume balanced low-fat meals,Avoid all alcohol and liver irritants
+hepatitis A,Consult physician for liver function tests,Practice strict hand hygiene and sanitation,Rest adequately and eat light digestible meals,Avoid alcohol and hepatotoxic substances
+Osteoarthristis,Engage in gentle low-impact physical exercise,Use warm compresses for morning joint stiffness,Consult an orthopedic specialist,Maintain healthy joint weight
+(vertigo) Paroymsal  Positional Vertigo,Lie down safely to prevent falls,Avoid abrupt head movements and sudden turns,Perform vestibular rehabilitation under guidance,Consult an ENT specialist if recurrent
+Hypoglycemia,Consume 15g fast-acting carbohydrates immediately,Recheck blood sugar after 15 minutes,Lie down safely until levels stabilize,Consult doctor if episodes recur
+Acne,Cleanse gently twice daily with mild wash,Avoid picking or squeezing lesions,Use non-comedogenic skincare products,Consult a dermatologist
+Diabetes ,Follow a balanced low-glycemic meal plan,Monitor blood glucose levels regularly,Engage in regular physical activity,Consult physician for comprehensive glycemic control
+Impetigo,Cleanse affected area gently with mild soap and water,Wash towels and bedding in hot water,Avoid scratching to prevent secondary spread,Consult physician for targeted prescription therapy
+Hypertension ,Monitor blood pressure at regular intervals,Adopt a low-sodium DASH dietary pattern,Engage in regular aerobic exercise,Consult physician for cardiovascular assessment
+Peptic ulcer diseae,Avoid NSAIDs alcohol and tobacco,Eat smaller frequent bland meals,Avoid acidic and heavily spiced foods,Consult gastroenterologist for diagnostic evaluation
+Dimorphic hemmorhoids(piles),Increase dietary fiber and whole grain intake,Drink plenty of water throughout the day,Take warm sitz baths to relieve discomfort,Avoid straining during bowel movements
+Common Cold,Rest adequately and stay well hydrated,Use steam inhalation or saline nasal spray,Monitor body temperature,Consult doctor if symptoms worsen or persist >7 days
+Chicken pox,Isolate to prevent transmission to others,Apply soothing calamine lotion to reduce itching,Keep fingernails short to prevent skin breakdown,Consult physician if high fever or chest signs appear
+Cervical spondylosis,Apply hot or cold therapy to neck area,Maintain ergonomic posture during desk work,Perform gentle neck stretching exercises,Consult a physical therapist or physician
+Hyperthyroidism,Consult an endocrinologist for thyroid panel,Avoid excess dietary iodine,Practice stress-reduction techniques,Follow up regularly for endocrine monitoring
+Urinary tract infection,Drink plenty of water to flush urinary tract,Avoid delaying urination when needed,Avoid bladder irritants like caffeine and alcohol,Consult physician for urinalysis and prescription care
+Varicose veins,Elevate legs when resting,Avoid prolonged sitting or standing in one place,Wear graduated compression stockings,Engage in regular walking and leg exercises
+Paralysis (brain hemorrhage),Call emergency medical services immediately,Do not administer oral food or fluids,Keep patient calm with head slightly elevated,Note exact time symptoms began for paramedics
+Typhoid,Consult physician for blood culture evaluation,Drink only boiled or purified water,Consume soft easily digestible nutritious foods,Complete the entire prescribed therapy course
+Hepatitis B,Consult a hepatology specialist,Ensure household contacts are vaccinated,Avoid all alcohol and liver-taxing substances,Follow up with routine liver panel testing
+Fungal infection,Keep affected skin clean and dry,Wear loose breathable cotton clothing,Avoid sharing towels and personal items,Consult doctor for targeted antifungal treatment
+Hepatitis C,Consult a specialist for antiviral evaluation,Avoid all alcohol consumption,Practice safe hygiene precautions,Schedule routine hepatic follow-ups
+Migraine,Rest in a quiet dark and cool room,Apply cold compress to forehead,Identify and avoid migraine triggers,Consult neurologist if headaches are frequent
+Bronchial Asthma,Move away from triggers like dust and smoke,Sit upright and practice slow diaphragmatic breathing,Keep prescribed rescue inhaler accessible,Seek immediate emergency care if breathing worsens
+Alcoholic hepatitis,Cease alcohol consumption completely,Maintain optimal clinical nutrition,Consult a hepatology specialist promptly,Undergo routine liver function monitoring
+Jaundice,Seek prompt medical assessment and liver panel testing,Maintain optimal hydration with water,Avoid alcohol and all hepatotoxic substances,Eat light digestible and low-fat meals
+Hepatitis E,Ensure drinking water is safe and boiled,Maintain rigorous food and personal hygiene,Rest adequately and avoid strenuous exertion,Avoid alcohol and unvetted medications
+Dengue,Seek immediate medical evaluation and CBC monitoring,Maintain continuous oral hydration with ORS,Avoid NSAIDs like ibuprofen or aspirin,Protect strictly against mosquito bites
+Hepatitis D,Consult a hepatology specialist for evaluation,Monitor liver function closely,Avoid alcohol and hepatotoxic agents completely,Ensure household members are vaccinated against Hepatitis B
+Heart attack,Call emergency medical services immediately,Sit upright and remain as calm as possible,Loosen tight clothing to assist breathing,Await emergency medical personnel
+Pneumonia,Seek urgent medical evaluation and chest imaging,Rest in an upright comfortable position,Maintain adequate hydration,Follow physician instructions and monitor oxygen levels
+Arthritis,Engage in gentle low-impact exercises like swimming,Apply heat for stiffness and cold for acute inflammation,Maintain healthy weight to reduce joint load,Consult a rheumatologist
+Gastroenteritis,Maintain hydration with oral rehydration solution,Adopt a bland diet (bananas rice applesauce toast),Take small frequent sips of fluid,Consult physician if unable to keep fluids down
+Tuberculosis,Consult physician for sputum evaluation and chest imaging,Cover mouth and nose when coughing,Complete the full prescribed course under medical supervision,Ensure proper room ventilation
