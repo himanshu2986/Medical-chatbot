@@ -57,5 +57,5 @@ server in development mode on localhost, port 5000.
 
 Import this repository into Vercel and set the project Root Directory to the repository root.
 Vercel detects the Flask application in `app.py` and installs its runtime dependencies from
-`requirements.txt`. The Vercel configuration excludes a duplicate model file from the function
-bundle; the application uses the identical `models/fitted_model.pickle2` file.
+`requirements.txt`. `.vercelignore` excludes a duplicate model file from the deployment; the
+application uses the identical `models/fitted_model.pickle2` file.
