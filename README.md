@@ -52,3 +52,10 @@ To run MedicalChatbot, `cd` into MedicalChatbot repo on your computer and run `p
 server in development mode on localhost, port 5000.
 
 `* Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)`
+
+## Deploy to Vercel
+
+Import this repository into Vercel and set the project Root Directory to the repository root.
+Vercel detects the Flask application in `app.py` and installs its runtime dependencies from
+`requirements.txt`. The Vercel configuration excludes a duplicate model file from the function
+bundle; the application uses the identical `models/fitted_model.pickle2` file.
